@@ -1,0 +1,7 @@
+Think in Boxes: DMMMSU-MLUC Student Portal
+
+For this activity, I chose the Online Payment Transaction Acknowledgements page of the DMMMSU-MLUC Student Portal. I started by looking at the overall layout and identifying its three main sections: the sidebar, top toolbar, and content window. Instead of focusing on every individual element right away, I treated these sections as the foundational blocks that make up the webpage.
+
+I then broke down each section into smaller elements. The sidebar contains the university logo, academic information or description, and navigation menus. The top toolbar contains the menu toggle, home button, and profile icon. Meanwhile, the content window contains the page heading, payment filter panel, and table of payment transactions.
+
+This approach helped me understand how a webpage can be organized into manageable sections before coding. By identifying the parent sections and their smaller components, it becomes easier to plan the HTML structure and determine how each element should be arranged and styled.
